@@ -1,27 +1,28 @@
-const header = document.querySelector("[data-site-header]");
-const navToggle = document.querySelector("[data-nav-toggle]");
-const primaryNav = document.querySelector("[data-primary-nav]");
+const toggle = document.querySelector("[data-nav-toggle]");
+const nav = document.querySelector("[data-primary-nav]");
+const narrow = window.matchMedia("(max-width: 760px)");
 
-function syncHeaderState() {
-  if (!header) return;
-  header.classList.toggle("is-scrolled", window.scrollY > 20);
+function setMenu(open) {
+  toggle.hidden = !narrow.matches;
+  toggle.setAttribute("aria-expanded", String(open));
+  toggle.textContent = open ? "Close" : "Menu";
+  nav.hidden = narrow.matches && !open;
 }
 
-syncHeaderState();
-window.addEventListener("scroll", syncHeaderState, { passive: true });
-
-navToggle?.addEventListener("click", () => {
-  const isOpen = navToggle.getAttribute("aria-expanded") === "true";
-  navToggle.setAttribute("aria-expanded", String(!isOpen));
-  primaryNav?.classList.toggle("is-open", !isOpen);
-  header?.classList.toggle("is-open", !isOpen);
-  document.body.classList.toggle("nav-open", !isOpen);
-});
-
-primaryNav?.addEventListener("click", (event) => {
-  if (!(event.target instanceof HTMLAnchorElement)) return;
-  navToggle?.setAttribute("aria-expanded", "false");
-  primaryNav.classList.remove("is-open");
-  header?.classList.remove("is-open");
-  document.body.classList.remove("nav-open");
-});
+if (toggle && nav) {
+  setMenu(false);
+  narrow.addEventListener("change", () => setMenu(false));
+  toggle.addEventListener("click", () => setMenu(nav.hidden));
+  document.addEventListener("click", (event) => {
+    if (event.target !== toggle && !nav.hidden && narrow.matches) setMenu(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && narrow.matches && !nav.hidden) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  document.addEventListener("focusin", (event) => {
+    if (!event.target.closest(".mast") && narrow.matches && !nav.hidden) setMenu(false);
+  });
+}

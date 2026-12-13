@@ -1,105 +1,168 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mobile App Development &amp; Delivery Services | Neil Patrick Potot</title>
-<meta name="description" content="Build a focused app or feature, restore a broken journey, unblock a build, or decide what to implement next. Agree on the scope and how to verify the result.">
-<meta property="og:title" content="Mobile App Development &amp; Delivery Services | Neil Patrick Potot"><meta property="og:description" content="Focused app builds, mobile repairs, release troubleshooting, and technical assessments with written scope and acceptance checks.">
-<style>
-
-:root {
-  color-scheme: light;
-  --bg: #fdfdfd;
-  --panel: #fff;
-  --ink: #111;
-  --muted: #555;
-  --line: #e5e5e5;
-}
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; color: var(--ink); background: var(--bg); font: 16px/1.6 Inter, ui-sans-serif, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
-a { color: inherit; text-decoration: none; }
-a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.wrap { width: min(1152px, calc(100% - 64px)); margin: auto; }
-.top { border-bottom: 1px solid var(--line); padding: 20px 0; }
-.top .wrap { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-.brand { font-size: .9rem; font-weight: 600; }
-.topnav { display: flex; gap: 20px; flex-wrap: wrap; font-size: .85rem; color: #444; }
-.eyebrow { font-size: .75rem; font-weight: 650; letter-spacing: .11em; text-transform: uppercase; color: #555; }
-.hero { padding: 82px 0 72px; }
-.hero h1 { max-width: 950px; margin: 20px 0 26px; font-size: clamp(2.8rem, 5.2vw, 4.7rem); font-weight: 500; line-height: 1.08; letter-spacing: -.05em; }
-.hero p { font-size: 1.15rem; max-width: 750px; color: #444; }
-.buttons { display: flex; gap: 15px; flex-wrap: wrap; margin-top: 28px; }
-.button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 22px; border: 1px solid #111; border-radius: 2px; color: #fff; background: #111; font-size: .9rem; font-weight: 600; }
-.button.alt { background: transparent; border-color: #ccc; color: #111; }
-.section { padding: 64px 0; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
-.section h2 { margin: 10px 0 18px; font-size: 2rem; font-weight: 500; line-height: 1.2; letter-spacing: -.035em; }
-.lead { max-width: 780px; color: #444; margin: 0 0 34px; }
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.service { padding: 25px; border: 1px solid var(--line); background: #fff; }
-.service h3 { font-size: 1.3rem; font-weight: 550; letter-spacing: -.025em; line-height: 1.3; margin: 12px 0 15px; }
-.service p { color: #444; }
-.pill { font-size: .72rem; font-weight: 650; text-transform: uppercase; letter-spacing: .08em; color: #666; }
-.proof { display: flex; flex-wrap: wrap; gap: 20px; }
-.proof a { border-bottom: 1px solid #aaa; font-size: .95rem; }
-.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
-.steps p { color: #444; }
-.steps h3 { font-size: 1.15rem; font-weight: 550; margin: 12px 0; }
-.callout { padding: 30px; border: 1px solid var(--line); background: #f5f5f5; }
-.callout p { color: #444; max-width: 750px; }
-.footer { padding: 35px 0; border-top: 1px solid var(--line); color: #666; font-size: .83rem; }
-.small { color: var(--muted); font-size: .87rem !important; }
-:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
-@media (max-width: 700px) {
-  .wrap { width: calc(100% - 40px); }
-  .top .wrap { align-items: flex-start; flex-direction: column; gap: 12px; }
-  .topnav { gap: 12px 17px; }
-  .hero { padding: 48px 0; }
-  .hero h1 { font-size: 2.8rem; }
-  .grid, .steps { grid-template-columns: 1fr; }
-  .section { padding: 42px 0; }
-  .callout { padding: 23px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software services and selected work — Neil Patrick Potot</title>
+  <meta name="description" content="Connect business tools, build or fix a mobile app, review an integration or recover a release. Try the demos and see examples of client work.">
+  <link rel="canonical" href="https://nei1even.github.io/services.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Software services and selected work — Neil Patrick Potot">
+  <meta property="og:description" content="Connect business tools, build or fix a mobile app, review an integration or recover a release. Try the demos and see examples of client work.">
+  <meta property="og:image" content="https://nei1even.github.io/assets/digital-pass-shop-preview.png">
+  <meta property="og:image:alt" content="A sample checkout for personalized workshop passes">
+  <meta property="og:url" content="https://nei1even.github.io/services.html">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-<header class="top"><div class="wrap"><a href="index.html" class="brand">NEIL PATRICK POTOT / MOBILE &amp; DELIVERY ENGINEERING</a><nav class="topnav" aria-label="Navigation"><a href="index.html">Portfolio</a><a href="#services">Services</a><a href="#proof">Evidence</a><a href="#contact">Contact</a></nav></div></header>
-<main>
-<section class="hero"><div class="wrap"><span class="eyebrow">Scoped engineering · Remote · Written updates</span><h1>Build a mobile app or solve a specific delivery problem.</h1><p>Start with a workflow you want to build, a journey your users can't complete, a failing release, or a decision your team needs to make. We agree on the result and how to check it before work starts.</p><div class="buttons"><a class="button" href="#contact">Discuss your project →</a><a class="button alt" href="#services">See service options</a></div><p class="small">Based in the Philippines · Written updates and agreed delivery checkpoints</p></div></section>
-<section id="services" class="section"><div class="wrap"><span class="eyebrow">Service options</span><h2>Choose the outcome you need</h2><p class="lead">I provide a fixed-scope quote once we agree on the target workflow or decision, the access needed, the acceptance checks, and the delivery window.</p><div class="grid">
-<article class="service">
-  <span class="pill">App development</span><h3>Build a focused app or feature</h3>
-  <p>You need a new app with one defined workflow, or a feature added to an existing app.</p>
-  <p><strong>What you get.</strong> The agreed screens and workflow, with any included API or data integration. I hand over the source changes, setup notes, and an installable build or demo when included.</p>
-  <p><strong>How we check it.</strong> Complete the workflow and check the agreed loading, empty, error, and access states on the target devices or environment. Verify that data saves and integrations respond where included.</p>
-  <div class="proof"><a href="index.html#jobtracker">See JobTracker, a personal alpha ↗</a></div>
-</article>
-<article class="service">
-  <span class="pill">App repair</span><h3>Restore a broken app journey</h3>
-  <p>Your users can't complete a specific task, such as recovering an account, loading a screen, or checking out.</p>
-  <p><strong>What you get.</strong> Steps to reproduce the failure, an explanation of the cause, a focused app or API fix within the agreed access, and regression checks.</p>
-  <p><strong>How we check it.</strong> Reproduce the original failure, then replay the same journey after the fix. Run the agreed checks for nearby behavior and record the version and environment tested.</p>
-  <div class="proof"><a href="index.html#recovery-result">Read the account-recovery case ↗</a></div>
-</article>
-<article class="service">
-  <span class="pill">Build and release repair</span><h3>Unblock a build or release</h3>
-  <p>A failing build, signing step, automated check, or app and backend mismatch is blocking delivery.</p>
-  <p><strong>What you get.</strong> A diagnosis, focused code or configuration changes, build evidence, and notes your team can use if the issue recurs.</p>
-  <p><strong>How we check it.</strong> Run the intended build or job with its required checks intact. Confirm the agreed build output, source version, platform, and environment. If included, check app and backend compatibility and confirm delivery to the named test channel.</p>
-  <div class="proof"><a href="index.html#release-result">Read the coordinated test-release case ↗</a></div>
-</article>
-<article class="service" id="security">
-  <span class="pill">Technical assessment</span><h3>Decide the next implementation step</h3>
-  <p>You need to choose an integration approach or understand what is blocking a specific release.</p>
-  <p><strong>What you get.</strong> A review of the agreed code or configuration, options and tradeoffs, and a recommendation with a prioritized next step. I record dependencies, owners, and open questions.</p>
-  <p><strong>How we check it.</strong> The report answers the agreed decision, links each material finding to evidence or marks it as unknown, and states how to verify the next milestone.</p>
-  <p class="small">An optional pre-release configuration review covers only the agreed files and settings. The assessment ends with findings and a recommendation.</p>
-</article>
-</div></div></section>
-<section id="results" class="section"><div class="wrap"><span class="eyebrow">What you receive</span><h2>A result your team can review</h2><p class="lead">The handover records what I delivered, how to repeat the checks, and which dependencies still need an owner. Deployment, store submission, and test distribution are separate deliverables we can agree to include.</p></div></section>
-<section id="proof" class="section"><div class="wrap"><span class="eyebrow">Selected work</span><h2>See the work behind these services</h2><p class="lead">JobTracker is a personal alpha with a public overview and a workspace that requires sign-in. Mobile Delivery Lab and Digital Pass Shop are interactive demos with fictional scenarios. The two anonymized professional cases cover an account-recovery repair and delivery for testing.</p><div class="proof"><a href="https://alpha.tryjobtracker.app">Visit the JobTracker alpha page ↗</a><a href="mobile-delivery-lab/">Try Mobile Delivery Lab ↗</a><a href="digital-pass-shop/">Try Digital Pass Shop ↗</a><a href="index.html#recovery-result">Account-recovery repair ↗</a><a href="index.html#release-result">App and backend delivery for testing ↗</a><a href="https://github.com/Nei1eveN">GitHub profile ↗</a></div></div></section>
-<section class="section"><div class="wrap"><span class="eyebrow">Project process</span><h2>How an engagement works</h2><div class="steps"><div><h3>01 · Share the goal</h3><p>Describe what you want to build, fix, or decide. Include the platform, desired result, and relevant examples. Remove sensitive data from any screenshots or logs.</p></div><div><h3>02 · Agree on one milestone</h3><p>Once we agree on access, scope, acceptance checks, and delivery window, I send a written quote with exclusions and payment terms. Work starts with a funded milestone or deposit.</p></div><div><h3>03 · Review the result</h3><p>Review the build, repair, or findings against the agreed checks. I share the evidence and what your team needs for handover. We scope new requirements separately.</p></div></div></div></section>
-<section id="contact" class="section"><div class="wrap"><div class="callout"><span class="eyebrow">Project inquiries</span><h2>Tell me what you want to build, fix, or decide.</h2><p>Describe the workflow or problem, your target platform, and what a successful result looks like. Share your target date and budget range if you have them.</p><div class="buttons"><a class="button" href="mailto:neilpotot@gmail.com?subject=Scoped%20engineering%20project%20inquiry&amp;body=Hi%20Neil%2C%0A%0AWhat%20I%20want%20to%20build%2C%20fix%2C%20or%20decide%3A%20%0APlatform%20or%20stack%2C%20if%20known%3A%20%0AExpected%20result%3A%20%0ATarget%20date%3A%20%0ABudget%20range%3A%20">Email a project brief →</a></div><p class="small">Contact: neilpotot@gmail.com. Scope, availability, payment terms, and timelines require written agreement.</p></div></div></section>
-</main><footer class="footer"><div class="wrap">© 2026 Neil Patrick Potot · <a href="index.html">Main portfolio</a> · <a href="https://github.com/Nei1eveN">GitHub</a></div></footer>
-</body></html>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="name" href="index.html#top">
+        <svg aria-hidden="true" width="29" height="29" viewBox="0 0 32 32" fill="currentColor">
+          <path d="M1 29V3h6l17 17V3h7v26h-6L8 12v17Z"/>
+        </svg>
+        Neil Patrick Potot
+      </a>
+      <button class="menu" type="button" aria-controls="primary-nav" aria-expanded="false" data-nav-toggle hidden>Menu</button>
+      <nav id="primary-nav" data-primary-nav aria-label="Main">
+        <a href="#proof">Work</a>
+        <a href="#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="https://www.linkedin.com/in/neil-patrick-potot/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a class="talk" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap services-intro">
+      <div>
+        <p class="label">Freelance software services</p>
+        <h1>What do you want to <em>build or fix?</em></h1>
+      </div>
+      <div>
+        <p class="lead">I can get online orders into the system your team uses, fix a broken checkout or get an app update ready for testing.</p>
+        <div class="actions">
+          <a class="button" href="#services">Find a service ↓</a>
+          <a class="plain" href="digital-pass-shop/">Try a sample order <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="proof-title">Selected work</h2>
+          <a class="plain" href="index.html#experience">Read client cases <span aria-hidden="true">↗</span></a>
+        </div>
+      <div class="projects">
+        <article id="digital-pass-shop">
+          <a class="visual shop" href="digital-pass-shop/" aria-label="Open Digital Pass Shop">
+            <img src="assets/digital-pass-shop-preview.png" alt="Workshop catalog with individual gift options" width="695" height="860" loading="lazy">
+          </a>
+          <p class="label">Checkout demo</p>
+          <h3><a href="digital-pass-shop/">Digital Pass Shop <span aria-hidden="true">↗</span></a></h3>
+          <p>Give two passes to different people. Change the quantity and see whose name stays with each pass. Simulate an interruption after payment and recover the order.</p>
+        </article>
+        <article id="jobtracker">
+          <a class="visual job" href="https://alpha.tryjobtracker.app/" aria-label="Visit the JobTracker alpha">
+            <img src="assets/jobtracker-preview.png" alt="Preview of the JobTracker personal project" width="1280" height="720" loading="lazy">
+          </a>
+          <p class="label">Personal project, public alpha</p>
+          <h3><a href="https://alpha.tryjobtracker.app/">JobTracker <span aria-hidden="true">↗</span></a></h3>
+          <p>Review opportunities, save examples of your work and prepare a reply. You decide when to apply. The overview is public and the workspace requires sign-in.</p>
+        </article>
+        <article id="delivery-lab">
+          <a class="visual lab" href="mobile-delivery-lab/" aria-label="Open Mobile Delivery Lab">
+            <img src="assets/mobile-delivery-lab-preview.png" alt="A simulated app release with a failed request for orders" width="1440" height="1043" loading="lazy">
+          </a>
+          <p class="label">Release demo</p>
+          <h3><a href="mobile-delivery-lab/">Mobile Delivery Lab <span aria-hidden="true">↗</span></a></h3>
+          <p>A new app version shows an empty order list. Inspect the request, choose a release plan and check whether both versions can still load orders.</p>
+        </article>
+      </div>
+        <div class="links related">
+          <strong>Professional examples</strong>
+          <a href="index.html#recovery-result">Fixing account recovery <span aria-hidden="true">↗</span></a>
+          <a href="index.html#release-result">Coordinating a test release <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="band tint" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <p class="label">Services</p>
+        <h2 id="services-title">Choose a starting point</h2>
+        <div class="scopes">
+          <article id="integrations">
+            <h3>Connect business tools</h3>
+            <div>
+              <p>Does your team copy order details between an inbox, a spreadsheet and a store? I can connect the tools, match each record to its order and flag anything that needs a person’s attention.</p>
+              <p><strong>How we check it</strong> — Try a complete order, one with missing details and one sent twice. Verify the records and review any exceptions together.</p>
+            </div>
+          </article>
+          <article id="development">
+            <h3>Build an app or feature</h3>
+            <div>
+              <p>I build a focused feature in Flutter or Android, including the screens, data and API connections it needs. A first milestone might cover choosing items, entering details and confirming an order.</p>
+              <p><strong>How we check it</strong> — Walk through the feature on the agreed devices. Check that data saves and the app handles empty results, loading and errors.</p>
+            </div>
+          </article>
+          <article id="repair">
+            <h3>Fix a problem in an app</h3>
+            <div>
+              <p>When people can’t check out, sign in or recover an account, I reproduce the problem and trace it across the app and its services. I make the agreed fix and document the cause.</p>
+              <p><strong>How we check it</strong> — Repeat the original steps, test related actions and add a regression check to catch the problem if it returns.</p>
+            </div>
+          </article>
+          <article id="delivery">
+            <h3>Unblock a release</h3>
+            <div>
+              <p>I diagnose build failures, signing errors and version mismatches. I repair the agreed code or configuration and record which versions work together.</p>
+              <p><strong>How we check it</strong> — Run the build with the required checks enabled. Confirm the output and, when included, verify delivery to testers.</p>
+            </div>
+          </article>
+          <article id="security">
+            <h3>Review a technical decision</h3>
+            <div>
+              <p>Before committing to a build or a release, I can review an integration, app architecture or release configuration. I compare the options and explain what I’d do next.</p>
+              <p><strong>What you receive</strong> — A written recommendation with tradeoffs, open questions, dependencies and the checks to run before proceeding. Implementation is quoted separately.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="results" aria-labelledby="delivery-title">
+      <div class="wrap halves">
+        <div><p class="label">Working together</p><h2 id="delivery-title">From first message to handover</h2></div>
+        <div>
+          <p>Start with a short description of the task. Once we agree on access, scope, timing and how to check the result, I send a written quote. Work starts with a funded milestone or deposit.</p>
+          <p>I’m based in the Philippines and work remotely with written updates. I deliver the agreed changes or findings, verification steps and a record of anything still open.</p>
+          <p>We agree separately on test distribution, store submission and production deployment.</p>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap halves">
+        <div>
+          <p class="label">Project inquiries</p>
+          <h2 id="contact-title">What would you like to build or fix?</h2>
+          <p>Tell me what you’re trying to do and where things get stuck. A few lines are enough to start. Please leave out private customer details.</p>
+        </div>
+        <div class="reply">
+          <a class="button" href="mailto:neilpotot@gmail.com?subject=Project%20inquiry&amp;body=Hi%20Neil%2C%0D%0A%0D%0AHere%E2%80%99s%20what%20I%E2%80%99m%20trying%20to%20do.%0D%0A%0D%0AHere%E2%80%99s%20where%20I%20need%20help.%0D%0A%0D%0A">Email Neil <span aria-hidden="true">↗</span></a>
+          <a class="plain" href="mailto:neilpotot@gmail.com">neilpotot@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <span>© 2026 Neil Patrick Potot</span>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/neil-patrick-potot/">LinkedIn</a>
+      <a href="https://github.com/Nei1eveN">GitHub</a>
+      <a href="index.html">Portfolio</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
